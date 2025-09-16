@@ -1,0 +1,14 @@
+mp-env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.bak
+*.tmp
+*.log
+*.db
+.DS_Store
+Thumbs.db
+.env
+venv/
